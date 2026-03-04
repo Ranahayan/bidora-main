@@ -1,0 +1,25 @@
+{
+  "name": "bidora-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxtjs/tailwindcss": "6.8.0",
+    "@pinia/nuxt": "0.4.11",
+    "nuxt": "3.8.2",
+    "pinia": "2.1.7"
+  },
+  "overrides": {
+    "chokidar": "3.5.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.1"
+  }
+}
